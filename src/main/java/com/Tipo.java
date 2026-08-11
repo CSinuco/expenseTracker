@@ -1,0 +1,7 @@
+package com;
+
+public enum Tipo {
+    ENTRETENIMIENTO,TRANSPORTE, COMIDA, DEUDA, SERVICIOS, URGENCIAS;
+
+
+}
